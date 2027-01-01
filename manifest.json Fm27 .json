@@ -1,0 +1,16 @@
+{
+  "name": "FM 27",
+  "short_name": "FM 27",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#0b1d12",
+  "theme_color": "#0b1d12",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%230b1d12'/%3E%3Ctext x='256' y='310' font-size='160' text-anchor='middle' fill='white'%3EFM%3C/text%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
